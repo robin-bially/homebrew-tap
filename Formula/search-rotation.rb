@@ -5,8 +5,8 @@ class SearchRotation < Formula
 
   desc "MCP server for web search and page extraction across multiple providers"
   homepage "https://github.com/robin-bially/search-rotation-mcp"
-  url "https://github.com/robin-bially/search-rotation-mcp/releases/download/v0.6.1/search-rotation-0.6.1.tgz"
-  sha256 "9bf93f5757c8407c6b65e518fde1d04e69ef6d26cb04f465ad1f87e4628d3304"
+  url "https://github.com/robin-bially/search-rotation-mcp/releases/download/v0.6.2/search-rotation-0.6.2.tgz"
+  sha256 "b690f6c77e1cfbf60a9365b717abf33ab11ca074eee593c0629f1dbfc0c16f32"
   license "MIT"
 
   depends_on "node@24"
